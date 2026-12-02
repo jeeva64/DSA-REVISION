@@ -221,6 +221,7 @@
 | [0692-top-k-frequent-words](https://github.com/jeeva64/DSA-REVISION/tree/master/0692-top-k-frequent-words) |
 | [0953-reverse-only-letters](https://github.com/jeeva64/DSA-REVISION/tree/master/0953-reverse-only-letters) |
 | [1910-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/jeeva64/DSA-REVISION/tree/master/1910-check-if-binary-string-has-at-most-one-segment-of-ones) |
+| [2129-capitalize-the-title](https://github.com/jeeva64/DSA-REVISION/tree/master/2129-capitalize-the-title) |
 | [2235-capitalize-the-title](https://github.com/jeeva64/DSA-REVISION/tree/master/2235-capitalize-the-title) |
 | [2390-removing-stars-from-a-string](https://github.com/jeeva64/DSA-REVISION/tree/master/2390-removing-stars-from-a-string) |
 | [3838-weighted-word-mapping](https://github.com/jeeva64/DSA-REVISION/tree/master/3838-weighted-word-mapping) |
