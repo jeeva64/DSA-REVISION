@@ -1,22 +1,19 @@
+//Optimal Solution
 class Solution {
     public boolean canConstruct(String ransomNote, String magazine) {
-        //Hashing
         int[] freq = new int[128];
 
-        //Populate magazine frequency 
-        for(char c : magazine.toCharArray()){
-            //converts ch by ASCII
-            freq[c - '0']++;
+        for(char ch : magazine.toCharArray())
+            freq[ch - '0']++;
+
+        for(char ch : ransomNote.toCharArray())
+            freq[ch - '0']--;
+
+        for(int f : freq) {
+            if(f < 0)
+                return false;
         }
 
-        //decrement ransomNote in freq 
-        for(char c : ransomNote.toCharArray()){
-            freq[c - '0']--;
-        }
-
-        for(int count : freq){
-            if(count < 0) return false;
-        }
         return true;
     }
 }
