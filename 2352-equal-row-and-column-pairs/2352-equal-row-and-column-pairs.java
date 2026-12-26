@@ -1,14 +1,14 @@
+//Brute Force Solution
 class Solution {
-    public int equalPairs(int[][] grids) {
-        int n = grids.length;
-        int result = 0;
+    public int equalPairs(int[][] grid) {
+        int n = grid.length, result = 0;
 
         for(int row = 0; row < n; row++) {
-            for(int col = 0; col < grids[row].length; col++) {
+            for(int col = 0; col < n; col++) {
                 boolean isValid = true;
 
                 for(int k = 0; k < n; k++) {
-                    if(grids[row][k] != grids[k][col]) {
+                    if(grid[row][k] != grid[k][col]) {
                         isValid = false;
                         break;
                     }
